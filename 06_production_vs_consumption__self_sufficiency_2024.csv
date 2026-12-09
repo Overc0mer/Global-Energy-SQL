@@ -1,0 +1,80 @@
+country_name,fossil_prod_twh,fossil_cons_twh,net_surplus_twh,self_sufficiency_ratio,position,production_reported
+Russia,14954.0,7941.0,7013.0,1.88,Major net exporter,1
+Saudi Arabia,7148.0,3265.0,3883.0,2.19,Major net exporter,1
+Australia,4957.0,1413.0,3544.0,3.51,Major net exporter,1
+Indonesia,5776.0,2663.0,3113.0,2.17,Major net exporter,1
+Canada,5631.0,2576.0,3056.0,2.19,Major net exporter,1
+United States,23255.0,21167.0,2089.0,1.1,Net exporter,1
+Qatar,2672.0,648.0,2024.0,4.12,Major net exporter,1
+Norway,2131.0,150.0,1981.0,14.19,Major net exporter,1
+Iraq,2627.0,732.0,1895.0,3.59,Major net exporter,1
+Iran,5356.0,3517.0,1839.0,1.52,Major net exporter,1
+United Arab Emirates,2704.0,1381.0,1324.0,1.96,Major net exporter,1
+Kuwait,1670.0,525.0,1145.0,3.18,Major net exporter,1
+Kazakhstan,1856.0,815.0,1040.0,2.28,Major net exporter,1
+Algeria,1636.0,758.0,878.0,2.16,Major net exporter,1
+Oman,1011.0,442.0,569.0,2.29,Major net exporter,1
+Colombia,1007.0,449.0,558.0,2.24,Major net exporter,1
+Azerbaijan,717.0,199.0,518.0,3.61,Major net exporter,1
+Brazil,2376.0,1889.0,487.0,1.26,Net exporter,1
+Turkmenistan,839.0,371.0,468.0,2.26,Major net exporter,1
+Venezuela,895.0,510.0,385.0,1.76,Major net exporter,1
+Argentina,1123.0,805.0,318.0,1.39,Net exporter,1
+South Africa,1545.0,1292.0,253.0,1.2,Net exporter,1
+Ecuador,297.0,170.0,127.0,1.75,Major net exporter,1
+Trinidad and Tobago,283.0,160.0,124.0,1.77,Major net exporter,1
+Iceland,0.0,13.0,-13.0,0.0,Import-dependent,0
+North Macedonia,0.0,25.0,-25.0,0.0,Import-dependent,0
+Latvia,0.0,27.0,-27.0,0.0,Import-dependent,0
+Cyprus,0.0,30.0,-30.0,0.0,Import-dependent,0
+Luxembourg,0.0,34.0,-34.0,0.0,Import-dependent,0
+Israel,214.0,249.0,-35.0,0.86,Partial importer,1
+Slovenia,0.0,44.0,-44.0,0.0,Import-dependent,0
+Estonia,0.0,45.0,-45.0,0.0,Import-dependent,0
+Peru,220.0,270.0,-50.0,0.81,Partial importer,1
+Lithuania,0.0,56.0,-56.0,0.0,Import-dependent,0
+Denmark,53.0,112.0,-59.0,0.47,Import-dependent,1
+Croatia,0.0,73.0,-73.0,0.0,Import-dependent,0
+Sri Lanka,0.0,84.0,-84.0,0.0,Import-dependent,0
+Bulgaria,29.0,120.0,-91.0,0.24,Import-dependent,1
+Romania,145.0,258.0,-112.0,0.56,Partial importer,1
+Slovakia,0.0,115.0,-115.0,0.0,Import-dependent,0
+New Zealand,18.0,135.0,-117.0,0.13,Import-dependent,1
+Finland,0.0,120.0,-120.0,0.0,Import-dependent,0
+Ukraine,287.0,417.0,-131.0,0.69,Partial importer,1
+Ireland,0.0,140.0,-140.0,0.0,Import-dependent,0
+Switzerland,0.0,143.0,-143.0,0.0,Import-dependent,0
+Portugal,0.0,160.0,-160.0,0.0,Import-dependent,0
+Sweden,0.0,164.0,-164.0,0.0,Import-dependent,0
+Hungary,7.0,187.0,-179.0,0.04,Import-dependent,1
+Malaysia,1084.0,1262.0,-179.0,0.86,Partial importer,1
+Czechia,96.0,280.0,-184.0,0.34,Import-dependent,1
+Uzbekistan,469.0,662.0,-193.0,0.71,Partial importer,1
+Egypt,837.0,1057.0,-220.0,0.79,Partial importer,1
+Austria,0.0,228.0,-228.0,0.0,Import-dependent,0
+Greece,9.0,251.0,-241.0,0.04,Import-dependent,1
+Morocco,0.0,251.0,-251.0,0.0,Import-dependent,0
+Hong Kong,0.0,270.0,-270.0,0.0,Import-dependent,0
+Belarus,0.0,272.0,-272.0,0.0,Import-dependent,0
+Bangladesh,197.0,523.0,-326.0,0.38,Import-dependent,1
+Chile,0.0,345.0,-345.0,0.0,Import-dependent,0
+Pakistan,360.0,715.0,-355.0,0.5,Partial importer,1
+Belgium,0.0,490.0,-490.0,0.0,Import-dependent,0
+Poland,422.0,973.0,-551.0,0.43,Import-dependent,1
+Mexico,1514.0,2082.0,-567.0,0.73,Partial importer,1
+Philippines,0.0,573.0,-573.0,0.0,Import-dependent,0
+Netherlands,81.0,743.0,-662.0,0.11,Import-dependent,1
+Vietnam,445.0,1143.0,-698.0,0.39,Import-dependent,1
+United Kingdom,662.0,1410.0,-748.0,0.47,Import-dependent,1
+Thailand,466.0,1313.0,-846.0,0.36,Import-dependent,1
+Singapore,0.0,1048.0,-1048.0,0.0,Import-dependent,0
+Spain,0.0,1052.0,-1052.0,0.0,Import-dependent,1
+Taiwan,0.0,1141.0,-1141.0,0.0,Import-dependent,0
+France,0.0,1145.0,-1145.0,0.0,Import-dependent,0
+Italy,80.0,1330.0,-1250.0,0.06,Import-dependent,1
+Turkey,208.0,1667.0,-1459.0,0.12,Import-dependent,1
+Germany,265.0,2400.0,-2135.0,0.11,Import-dependent,1
+South Korea,3.0,2969.0,-2966.0,0.0,Import-dependent,1
+Japan,4.0,3951.0,-3947.0,0.0,Import-dependent,1
+India,5721.0,10111.0,-4390.0,0.57,Partial importer,1
+China,31205.0,38907.0,-7702.0,0.8,Partial importer,1

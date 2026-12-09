@@ -1,0 +1,5 @@
+position,countries,pct_of_fossil_consumption
+1 Major net exporter (>=1.5),20,20.9
+2 Net exporter (1.0-1.5),4,18.3
+3 Partial importer (0.5-1.0),11,40.7
+4 Import-dependent (<0.5),44,20.1

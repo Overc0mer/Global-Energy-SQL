@@ -1,0 +1,11 @@
+rank,country_name,energy_twh,pct_of_country_total,pct_of_population,kwh_per_person
+1,China,47072.0,27.5,17.6,33089.0
+2,United States,26217.0,15.3,4.2,76327.0
+3,India,10828.0,6.3,17.8,7529.0
+4,Russia,8761.0,5.1,1.8,60237.0
+5,Japan,4859.0,2.8,1.5,39065.0
+6,Canada,3888.0,2.3,0.5,98930.0
+7,Brazil,3854.0,2.3,2.6,18252.0
+8,Iran,3596.0,2.1,1.1,39688.0
+9,South Korea,3558.0,2.1,0.6,68753.0
+10,Saudi Arabia,3201.0,1.9,0.4,96222.0

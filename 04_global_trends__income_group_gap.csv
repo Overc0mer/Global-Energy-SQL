@@ -1,0 +1,5 @@
+region_name,population_bn,energy_twh,kwh_per_person,pct_of_population,pct_of_energy,x_low_income
+High-income countries,1.42,77330.0,54581.0,17.5,46.3,49.1
+Upper-middle-income countries,2.85,72467.0,25401.0,35.3,43.4,22.9
+Lower-middle-income countries,3.08,16291.0,5284.0,38.1,9.8,4.8
+Low-income countries,0.74,817.0,1111.0,9.1,0.5,1.0

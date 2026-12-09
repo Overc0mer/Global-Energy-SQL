@@ -1,0 +1,5 @@
+quartile,countries,min_gdp_per_capita,max_gdp_per_capita,avg_kwh_per_person
+1,42,689.0,4444.0,1732.0
+2,41,4538.0,12659.0,9927.0
+3,41,12792.0,27472.0,25931.0
+4,41,28387.0,131991.0,64547.0

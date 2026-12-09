@@ -1,0 +1,157 @@
+country_name,gdp_change_pct,population_change_pct,energy_change_pct,pattern
+China,697.0,24.0,461.0,Relative decoupling
+United States,111.0,35.0,17.0,Relative decoupling
+India,498.0,65.0,337.0,Relative decoupling
+Japan,29.0,1.0,-4.0,Absolute decoupling
+Germany,94.0,5.0,-18.0,Absolute decoupling
+Russia,103.0,-2.0,-14.0,Absolute decoupling
+Indonesia,387.0,52.0,358.0,Relative decoupling
+Brazil,169.0,41.0,139.0,Relative decoupling
+France,63.0,16.0,-13.0,Absolute decoupling
+United Kingdom,74.0,19.0,-20.0,Absolute decoupling
+Turkey,390.0,55.0,251.0,Relative decoupling
+South Korea,259.0,17.0,236.0,Relative decoupling
+Italy,45.0,5.0,-18.0,Absolute decoupling
+Mexico,147.0,55.0,74.0,Relative decoupling
+Saudi Arabia,692.0,202.0,239.0,Relative decoupling
+Canada,111.0,40.0,32.0,Relative decoupling
+Spain,115.0,22.0,49.0,Relative decoupling
+Iran,394.0,53.0,330.0,Relative decoupling
+Egypt,541.0,93.0,184.0,Relative decoupling
+Australia,190.0,53.0,58.0,Relative decoupling
+Pakistan,355.0,110.0,220.0,Relative decoupling
+Taiwan,291.0,14.0,125.0,Relative decoupling
+Poland,296.0,1.0,-2.0,Absolute decoupling
+Nigeria,562.0,130.0,165.0,Relative decoupling
+Thailand,176.0,31.0,292.0,Energy grew faster than GDP
+Philippines,345.0,81.0,205.0,Relative decoupling
+Netherlands,114.0,19.0,5.0,Relative decoupling
+Malaysia,513.0,95.0,461.0,Relative decoupling
+Bangladesh,665.0,52.0,593.0,Relative decoupling
+Argentina,152.0,39.0,95.0,Relative decoupling
+Vietnam,658.0,52.0,1577.0,Energy grew faster than GDP
+United Arab Emirates,1818.0,440.0,292.0,Relative decoupling
+Colombia,193.0,59.0,148.0,Relative decoupling
+South Africa,208.0,53.0,31.0,Relative decoupling
+Algeria,406.0,79.0,133.0,Relative decoupling
+Switzerland,139.0,31.0,-10.0,Absolute decoupling
+Iraq,643.0,151.0,186.0,Relative decoupling
+Romania,294.0,-16.0,-51.0,Absolute decoupling
+Kazakhstan,158.0,17.0,-5.0,Absolute decoupling
+Sweden,106.0,23.0,-3.0,Absolute decoupling
+Belgium,79.0,17.0,12.0,Relative decoupling
+Norway,286.0,29.0,8.0,Relative decoupling
+Singapore,569.0,86.0,228.0,Relative decoupling
+Chile,235.0,46.0,223.0,Relative decoupling
+Austria,92.0,18.0,14.0,Relative decoupling
+Uzbekistan,182.0,71.0,14.0,Relative decoupling
+Qatar,7211.0,557.0,617.0,Relative decoupling
+Hong Kong,124.0,34.0,56.0,Relative decoupling
+Czechia,135.0,4.0,-18.0,Absolute decoupling
+Peru,230.0,52.0,216.0,Relative decoupling
+Israel,261.0,100.0,138.0,Relative decoupling
+Morocco,205.0,53.0,222.0,Energy grew faster than GDP
+Ukraine,-38.0,-21.0,-81.0,GDP fell
+Ireland,367.0,45.0,58.0,Relative decoupling
+Denmark,98.0,15.0,-4.0,Absolute decoupling
+Portugal,73.0,4.0,30.0,Relative decoupling
+Myanmar,492.0,35.0,489.0,Relative decoupling
+Hungary,167.0,-7.0,-17.0,Absolute decoupling
+Ethiopia,500.0,163.0,508.0,Energy grew faster than GDP
+Greece,63.0,2.0,9.0,Relative decoupling
+Sri Lanka,280.0,40.0,226.0,Relative decoupling
+Finland,69.0,12.0,-1.0,Absolute decoupling
+Kuwait,948.0,172.0,412.0,Relative decoupling
+New Zealand,169.0,51.0,25.0,Relative decoupling
+Tanzania,798.0,148.0,499.0,Relative decoupling
+Dominican Republic,585.0,57.0,232.0,Relative decoupling
+Kenya,358.0,137.0,188.0,Relative decoupling
+Oman,869.0,168.0,811.0,Relative decoupling
+Belarus,50.0,-10.0,-35.0,Absolute decoupling
+Azerbaijan,229.0,42.0,-19.0,Absolute decoupling
+Ecuador,173.0,70.0,175.0,Energy grew faster than GDP
+Angola,1279.0,207.0,342.0,Relative decoupling
+Slovakia,131.0,4.0,-28.0,Absolute decoupling
+Venezuela,-42.0,42.0,7.0,GDP fell
+Guatemala,216.0,98.0,401.0,Energy grew faster than GDP
+Ghana,457.0,115.0,481.0,Energy grew faster than GDP
+Bulgaria,74.0,-23.0,-29.0,Absolute decoupling
+Tunisia,197.0,46.0,108.0,Relative decoupling
+Cote d'Ivoire,367.0,149.0,291.0,Relative decoupling
+Puerto Rico,92.0,-8.0,10.0,Relative decoupling
+Croatia,75.0,-19.0,-8.0,Absolute decoupling
+Uganda,527.0,169.0,656.0,Energy grew faster than GDP
+Jordan,404.0,211.0,164.0,Relative decoupling
+Turkmenistan,360.0,92.0,193.0,Relative decoupling
+Nepal,291.0,52.0,1386.0,Energy grew faster than GDP
+Panama,456.0,79.0,112.0,Relative decoupling
+Libya,349.0,63.0,47.0,Relative decoupling
+Democratic Republic of Congo,188.0,179.0,88.0,Relative decoupling
+Lithuania,66.0,-24.0,-67.0,Absolute decoupling
+Cuba,68.0,4.0,-41.0,Absolute decoupling
+Cameroon,261.0,144.0,109.0,Relative decoupling
+Costa Rica,251.0,63.0,211.0,Relative decoupling
+Bolivia,240.0,69.0,322.0,Energy grew faster than GDP
+Slovenia,93.0,6.0,2.0,Relative decoupling
+Uruguay,116.0,9.0,88.0,Relative decoupling
+Zambia,568.0,159.0,134.0,Relative decoupling
+Cambodia,396.0,133.0,3337.0,Energy grew faster than GDP
+Paraguay,193.0,68.0,336.0,Energy grew faster than GDP
+Yemen,35.0,175.0,-27.0,Absolute decoupling
+El Salvador,243.0,16.0,261.0,Energy grew faster than GDP
+Bahrain,1695.0,198.0,230.0,Relative decoupling
+Laos,781.0,75.0,4839.0,Energy grew faster than GDP
+Afghanistan,308.0,237.0,49.0,Relative decoupling
+Syria,-54.0,79.0,-42.0,GDP fell
+Senegal,225.0,129.0,324.0,Energy grew faster than GDP
+Latvia,22.0,-29.0,-56.0,Absolute decoupling
+Honduras,250.0,110.0,306.0,Energy grew faster than GDP
+Lebanon,401.0,60.0,253.0,Relative decoupling
+Mongolia,895.0,56.0,115.0,Relative decoupling
+North Korea,-19.0,25.0,-29.0,GDP fell
+Estonia,48.0,-14.0,-50.0,Absolute decoupling
+Botswana,490.0,87.0,227.0,Relative decoupling
+Madagascar,163.0,152.0,294.0,Energy grew faster than GDP
+Trinidad and Tobago,112.0,19.0,149.0,Energy grew faster than GDP
+Burkina Faso,247.0,146.0,1028.0,Energy grew faster than GDP
+Albania,179.0,-14.0,-7.0,Absolute decoupling
+Luxembourg,157.0,71.0,4.0,Relative decoupling
+Gabon,402.0,147.0,41.0,Relative decoupling
+Cyprus,223.0,69.0,64.0,Relative decoupling
+Benin,282.0,161.0,891.0,Energy grew faster than GDP
+Nicaragua,292.0,62.0,134.0,Relative decoupling
+Mozambique,40.0,149.0,1050.0,Energy grew faster than GDP
+Mali,217.0,151.0,1288.0,Energy grew faster than GDP
+North Macedonia,69.0,-11.0,4.0,Relative decoupling
+Rwanda,192.0,85.0,114.0,Relative decoupling
+Mauritius,121.0,17.0,177.0,Energy grew faster than GDP
+Malawi,222.0,115.0,236.0,Energy grew faster than GDP
+Zimbabwe,18.0,59.0,9.0,Relative decoupling
+Niger,262.0,205.0,262.0,Relative decoupling
+Chad,497.0,208.0,483.0,Relative decoupling
+Congo,175.0,154.0,181.0,Energy grew faster than GDP
+Guinea,374.0,118.0,257.0,Relative decoupling
+Namibia,197.0,111.0,77.0,Relative decoupling
+Equatorial Guinea,2100.0,280.0,5514.0,Energy grew faster than GDP
+Jamaica,41.0,19.0,13.0,Relative decoupling
+Malta,284.0,44.0,368.0,Energy grew faster than GDP
+Haiti,63.0,68.0,256.0,Energy grew faster than GDP
+Iceland,119.0,49.0,194.0,Energy grew faster than GDP
+Mauritania,439.0,150.0,416.0,Relative decoupling
+Togo,201.0,117.0,323.0,Energy grew faster than GDP
+Sierra Leone,69.0,97.0,30.0,Relative decoupling
+Eswatini,181.0,40.0,100.0,Relative decoupling
+Burundi,52.0,138.0,165.0,Energy grew faster than GDP
+Lesotho,49.0,26.0,448.0,Energy grew faster than GDP
+Gambia,250.0,150.0,166.0,Relative decoupling
+Cape Verde,536.0,38.0,767.0,Energy grew faster than GDP
+Liberia,15.0,142.0,19.0,Energy grew faster than GDP
+Central African Republic,19.0,78.0,30.0,Energy grew faster than GDP
+Barbados,0.0,9.0,2.0,Energy grew faster than GDP
+Djibouti,195.0,96.0,-52.0,Absolute decoupling
+Guinea-Bissau,158.0,116.0,28.0,Relative decoupling
+Seychelles,422.0,70.0,100.0,Relative decoupling
+Saint Lucia,144.0,30.0,246.0,Energy grew faster than GDP
+Comoros,258.0,88.0,558.0,Energy grew faster than GDP
+Sao Tome and Principe,221.0,84.0,120.0,Relative decoupling
+Dominica,145.0,-4.0,213.0,Energy grew faster than GDP
