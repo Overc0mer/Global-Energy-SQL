@@ -1,10 +1,10 @@
 # Global Energy Consumption and Production Analysis (SQL)
 
-An independent SQL analysis of how countries produce and consume energy, and how energy use relates to population and economic growth. Built on the Our World in Data (OWID) energy dataset: **218 countries and territories, 1965–2024**.
+An independent SQL analysis of how countries produce and consume energy, and how energy use is related to population and economic growth. This was built using the Our World in Data (OWID) energy dataset spanning 218 countries and territories from 1965–2024.
 
-**Questions**
+**Key Questions**
 
-1. How has world energy use grown compared with population?
+1. How has world energy use grown relative to the population?
 2. Who consumes the most energy, in total and per person, and how unequal is access?
 3. Which countries produce more fossil energy than they use, and which depend on imports?
 4. Has energy use kept pace with economic growth, or have economies become more efficient?
@@ -15,13 +15,13 @@ An independent SQL analysis of how countries produce and consume energy, and how
 
 ## Key findings
 
-**1. Energy use grew far faster than population.** World primary energy consumption rose from 43,360 TWh in 1965 to 176,737 TWh in 2024, a 4.1x increase. Population grew 2.45x over the same period, so energy use per person rose 67% (13,003 → 21,654 kWh).
+**1. Energy use outpaced population growth.** Global primary energy consumption rose from 43,360 TWh in 1965 to 176,737 TWh in 2024, a fourfold increase. Population grew 2.45x over the same period, with energy use per person rising 67% (13,003 → 21,654 kWh).
 
-**2. The center of world energy demand moved to Asia.** Asia's share of world consumption rose from 12.4% in 1965 to 55.4% in 2024. Europe's fell from 44.5% to 16.6% and North America's from 37.9% to 19.1%. China alone accounted for 27.5% of all country-level consumption in 2023, and its use has grown 493% since 1990.
+**2. Asia now accounts for the majority of global energy demand.** Asia's share of world consumption rose from 12.4% in 1965 to 55.4% in 2024. Europe's share fell from 44.5% to 16.6% and North America's from 37.9% to 19.1%. China alone accounted for 27.5% of all country-level consumption in 2023, and its use has grown nearly sixfold since 1990.
 
-**3. Energy use tracks income closely.** Across 165 countries in 2022, the rank correlation (Spearman) between GDP per person and energy use per person is 0.94. Countries in the top income quartile use an average of 64,547 kWh per person, 37 times the bottom quartile's 1,732. High-income countries hold 17.5% of the world's population and use 46.3% of its energy.
+**3. Energy use closely follows income.** Across 165 countries in 2022, the rank correlation between GDP per person and energy use per person is 0.94. Countries in the top income quartile use an average of 64,547 kWh per person, 37 times the bottom quartile's amount of 1,732. High-income countries hold 17.5% of the world's population but account for 46.3% of global energy use.
 
-**4. Economies have grown faster than their energy use.** Across 156 countries with complete data, GDP rose 204% between 1990 and 2022, while energy use rose 77% and population 50%. Energy used per dollar of GDP fell 42%.
+**4. Economies have grown faster than their energy use.** Across 156 countries with complete data, GDP rose 204% between 1990 and 2022, while energy use rose 77% and population 50%. Energy used per dollar of GDP (energy intensity) fell 42%, indicating a significant improvement in energy efficiency. 
 
 | Pattern, 1990–2022 | Countries | Share of 2022 energy use |
 |---|---:|---:|
@@ -30,11 +30,11 @@ An independent SQL analysis of how countries produce and consume energy, and how
 | Energy grew faster than GDP | 39 | 2.7% |
 | GDP fell | 4 | 0.9% |
 
-Germany, the United Kingdom, France, Italy and Japan all grew their economies while using less energy than in 1990.
+Germany, the United Kingdom, France, Italy and Japan all experienced cumulative economic growth while using less energy than in 1990. The United States has also experienced absolute decoupling since 2007, with energy use remaining below its peak despite substantial economic expansion. 
 
-**5. Fossil energy production is concentrated, and the biggest consumers import.** Of the 79 countries with detailed fuel data in 2024, 24 produce more fossil energy than they consume. Russia has the largest surplus (7,013 TWh) and Norway produces 14 times what it uses. China has the largest deficit (7,702 TWh; it produces 80% of what it consumes), followed by India, Japan and South Korea.
+**5. Fossil energy production is concentrated, and the biggest consumers are importers.** Of the 79 countries with detailed fuel data in 2024, 24 produce more fossil energy than they consume. Russia has the largest surplus (7,013 TWh) and Norway produces 14 times what it uses. China has the largest deficit (7,702 TWh), producing 80% of what it consumes, followed by India, Japan and South Korea.
 
-**6. The U.S. reversed a 40-year decline in self-sufficiency.** The U.S. fossil energy deficit peaked in 2005, when production covered 64% of consumption. The country became a net producer again in 2019 and produced 110% of its fossil consumption in 2024. The United Kingdom moved the other way: from a net exporter in the 1980s and 1990s (1.16 in 1985) to 0.47 in 2024.
+**6. The U.S. went from energy import dependence to becoming energy independent.** The U.S. fossil energy deficit peaked in 2005, when production covered 64% of consumption. The country became a net producer again in 2019 and produced 110% of its fossil consumption in 2024. The United Kingdom moved the other way: from a net exporter in the 1980s and 1990s to being heavily dependent on imports in 2024.
 
 All figures come from the query outputs in [`results/`](results/).
 
@@ -118,11 +118,11 @@ Aggregates such as "Europe (EI)" or "OPEC (EIA)" are kept out of the country tab
 - **Self-sufficiency ratio** = fossil production ÷ fossil consumption. For the 26 covered countries (such as France and the Philippines) whose output is too small for the Energy Institute to list separately, production is set to zero, so their ratios are lower bounds. They are flagged with `production_reported = 0`.
 - **Growth** is measured as total percentage change from 1990 to 2022. Aggregate comparisons use a fixed set of countries with data in both years, so totals compare like with like.
 - **Income vs energy** uses a Spearman rank correlation, computed with window functions, so the query needs no math extensions.
-- **Decoupling categories:** *absolute* = GDP rose while energy use fell; *relative* = both rose but energy rose more slowly.
+- **Decoupling categories:** *absolute* = GDP rose while energy use fell. *Relative* = both rose but energy rose more slowly.
 - **Per-capita rankings** exclude countries under 1 million people.
 
 ## Limitations
 
 - Fossil production vs consumption measures energy balance, not trade. A ratio above 1 indicates surplus production, but the dataset does not record actual exports or imports.
 - GDP is measured in 2011 international dollars (purchasing power parity), which favors cross-country comparison over market-exchange-rate comparisons.
-- Correlation between income and energy use does not establish which drives which.
+- Correlation between income and energy use does not establish which causes which.
